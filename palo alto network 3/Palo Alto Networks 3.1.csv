@@ -1,0 +1,12 @@
+KEY PERFORMANCE INDICATORS - SUMMARY,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+?? Avg Engagement Index: 2.72 / 4.0,,,,,,,,,,,,,,
+?? High Burnout Risk Employees: 126 (8.6%),,,,,,,,,,,,,,
+?? Medium Burnout Risk: 588 (40.0%),,,,,,,,,,,,,,
+?? Low Burnout Risk: 756 (51.4%),,,,,,,,,,EngagementIndex,BurnoutRisk_Encoded,WorkloadStressIndicator,WorkLifeBalanceIndex,SatisfactionStabilityScore
+? Avg Workload Stress: 1.37 / 3.0,,,,,,,,,Mean,2.723,0.571,1.369,0.587,0.453
+Avg Work-Life Balance Index: 0.59 / 1.0,,,,,,,,,Median,2.75,0,1,0.667,0.447
+?? Avg Satisfaction Stability: 0.45 / 1.0,,,,,,,,,Std Dev,0.504,0.645,0.712,0.236,0.203
+,,,,,,,,,Min,1.25,0,0,0,0
+Total Employees: 1470 Attrition Rate: 16.1%,,,,,,,,,Max,4,2,3,1,1
+,,,,,,,,,Outlier Count,32,0,0,0,0
